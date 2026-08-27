@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 with open("internal/domain/circle/service.go", "r") as f:
     content = f.read()
 
